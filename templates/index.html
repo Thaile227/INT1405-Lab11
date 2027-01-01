@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="vi">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lab 11 · RESTful Orders</title><link rel="stylesheet" href="/static/style.css"></head>
+<body>
+<header><div class="badge">HTPT <b>11</b></div><div class="heading"><h1>RESTful Order Management</h1><p>HTTP · JWT Bearer · HATEOAS · OpenAPI 3.0</p></div><a id="contract" href="/openapi.yaml">OpenAPI YAML</a></header>
+<nav class="mobile-tabs"><button data-view="controls" class="active">Thao tác</button><button data-view="network">Phản hồi</button><button data-view="trace">Nhật ký</button></nav>
+<main>
+  <section class="panel controls">
+    <div class="panel-title"><h2>Yêu cầu HTTP</h2></div>
+    <div class="scroll">
+      <div id="fields">
+        <label>Tài khoản<select id="account"><option value="lab-demo">Editor</option><option value="lab-viewer">Viewer chỉ đọc</option></select></label>
+        <label>Mặt hàng<input id="item" value="Sổ tay" maxlength="100"></label>
+        <label>Số lượng<input id="quantity" type="number" value="2" min="1" max="1000"></label>
+      </div>
+      <div class="actions">
+        <button id="login">Lấy JWT</button><button id="logout">Bỏ JWT</button>
+        <button id="fetch-orders">GET danh sách</button><button id="create-order">POST đơn mới</button>
+      </div>
+      <p class="hint">Chọn đơn để lấy các liên kết thao tác từ phản hồi API.</p>
+      <div id="orders" class="order-list"></div>
+    </div><div id="status" role="status">Chưa có JWT.</div>
+  </section>
+  <div class="order-data network">
+    <section class="panel output"><div class="panel-title"><h2>Phản hồi API</h2><span id="http-status">—</span></div>
+      <div class="scroll"><div id="links" class="order-links"></div><pre id="response"></pre></div>
+    </section>
+  </div>
+  <section class="panel trace"><div class="panel-title"><h2>Nhật ký HTTP</h2></div><div class="scroll"><ul id="http-trace"></ul></div></section>
+</main><script src="/static/app.js"></script></body>
+</html>

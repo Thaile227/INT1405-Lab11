@@ -1,0 +1,25 @@
+[HTTP GET /api/v1/orders] -> 401 UNAUTHORIZED
+[HTTP POST /demo/token] -> 200 OK
+[HTTP GET /api/v1/orders] -> 200 OK
+[HTTP POST /api/v1/orders] -> 201 CREATED
+[HTTP GET /api/v1/orders] -> 200 OK
+[HTTP PUT /api/v1/orders/1] -> 200 OK
+[HTTP GET /api/v1/orders] -> 200 OK
+[HTTP POST /api/v1/orders/1/pay] -> 200 OK
+[HTTP GET /api/v1/orders] -> 200 OK
+[HTTP POST /api/v1/orders/1/ship] -> 200 OK
+[HTTP GET /api/v1/orders] -> 200 OK
+[HTTP POST /api/v1/orders] -> 201 CREATED
+[HTTP GET /api/v1/orders] -> 200 OK
+[HTTP POST /api/v1/orders/2/cancel] -> 200 OK
+[HTTP GET /api/v1/orders] -> 200 OK
+[HTTP DELETE /api/v1/orders/2] -> 204 NO CONTENT
+[HTTP GET /api/v1/orders] -> 200 OK
+[HTTP POST /demo/token] -> 200 OK
+[HTTP GET /api/v1/orders] -> 200 OK
+[HTTP POST /api/v1/orders] -> 403 FORBIDDEN
+[HTTP GET /api/v1/orders] -> 200 OK
+[HTTP POST /demo/token] -> 200 OK
+[HTTP DELETE /api/v1/orders/1] -> 409 CONFLICT
+[HTTP GET /api/v1/orders/999] -> 404 NOT FOUND
+[HTTP POST /api/v1/orders] -> 400 BAD REQUEST

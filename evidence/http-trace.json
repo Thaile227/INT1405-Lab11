@@ -1,0 +1,129 @@
+{
+  "events": [
+    {
+      "method": "GET",
+      "path": "/api/v1/orders",
+      "status": 401
+    },
+    {
+      "method": "POST",
+      "path": "/demo/token",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/orders",
+      "status": 200
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/orders",
+      "status": 201
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/orders",
+      "status": 200
+    },
+    {
+      "method": "PUT",
+      "path": "/api/v1/orders/1",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/orders",
+      "status": 200
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/orders/1/pay",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/orders",
+      "status": 200
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/orders/1/ship",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/orders",
+      "status": 200
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/orders",
+      "status": 201
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/orders",
+      "status": 200
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/orders/2/cancel",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/orders",
+      "status": 200
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/v1/orders/2",
+      "status": 204
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/orders",
+      "status": 200
+    },
+    {
+      "method": "POST",
+      "path": "/demo/token",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/orders",
+      "status": 200
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/orders",
+      "status": 403
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/orders",
+      "status": 200
+    },
+    {
+      "method": "POST",
+      "path": "/demo/token",
+      "status": 200
+    },
+    {
+      "method": "DELETE",
+      "path": "/api/v1/orders/1",
+      "status": 409
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/orders/999",
+      "status": 404
+    },
+    {
+      "method": "POST",
+      "path": "/api/v1/orders",
+      "status": 400
+    }
+  ]
+}
